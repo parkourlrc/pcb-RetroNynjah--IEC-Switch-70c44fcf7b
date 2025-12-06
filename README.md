@@ -2,6 +2,8 @@
 A switch for Commodore 8-bit computers that allows connection of six IEC disk devices (six cables) to two computers.
 The chains can be switched on an off individually.
 It doesn't allow more devices to be active at the same time but it allows devices to be connected and disconnected without touching any cables.
+I.e. if you have three devices that are all using device number 8 you can activate one at a time using switches without disconnecting the other two.  
+The switch by the front input toggles connection between ccomputer on the rear input and a computer on the front input.
 
 <img src="enclosure/rev1/images/iec-switch.jpg" alt="Photo" width="600"/><br/>
 
