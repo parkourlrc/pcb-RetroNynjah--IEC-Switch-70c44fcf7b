@@ -3,11 +3,11 @@ A switch for Commodore 8-bit computers that allows connection of six IEC disk de
 The chains can be switched on an off individually.
 It doesn't allow more devices to be active at the same time but it allows devices to be connected and disconnected without touching any cables.
 
-<img src="enclosure/rev1/images/iec-switch.jpg" alt="Photo" width="400"/><br/>
+<img src="enclosure/rev1/images/iec-switch.jpg" alt="Photo" width="600"/><br/>
 
 ## Components
 The only components on the PCB are eight female 6-pin DIN connectors and seven latching switches (E-Switch PBH6U). A suitable part is PBH6UEENAG1DBLK.  
-<img src="pcb/rev1/images/pcb_rev1.png" alt="PCB render" width="400"/><br/>
+<img src="pcb/rev1/images/pcb_rev1.png" alt="PCB render" width="600"/><br/>
 
 ## Enclosure
 A suitable enclosure can be built using PCBs. All gerbers are included in this repository.
@@ -37,3 +37,5 @@ A suitable enclosure can be built using PCBs. All gerbers are included in this r
 2. Install PCB over stand-offs and secure with 40 mm stand-offs from top
 3. Add front, back and sides and lock with top PCB
 4. Secure top PCB using four screws
+
+All solder pads should be facing inward and can be used to secure enclosure pad using solder. This shouldn't be necessary and complicates disassembly.
